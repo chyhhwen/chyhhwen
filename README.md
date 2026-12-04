@@ -22,7 +22,7 @@
 
 ---
 
-### ♟️ 來下一盤西洋棋
+### ♟️ 來下一盤西洋棋(下完棋後須等待5分鐘)
 
 <p align="center">
   <a href="https://github.com/chyhhwen/readme-chess">
