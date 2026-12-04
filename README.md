@@ -1,22 +1,81 @@
-# 小赤
-- 🔭 I’m currently working on deep-learning
-- 🌱 I’m currently learning java
-- 👯 I’m looking to collaborate on Dogsbody
-- 📫 How to reach me: xiaochyh@gmail.com
-- ![C](https://img.shields.io/badge/-C-3776AB?style=flat-square&logo=c&logoColor=ffffff)
-  ![C++](https://img.shields.io/badge/-C++-3776AB?style=flat-square&logo=c++&logoColor=ffffff)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=Java&logoColor=ffffff)
-[![Python](https://img.shields.io/badge/-Python-F7DF1E?style=flat-square&logo=python&logoColor=ffffff)](https://www.python.org/)
-- ![html](https://img.shields.io/badge/html-FF8C00?style=flat-square&logo=html5&logoColor=ffffff)
-  ![css](https://img.shields.io/badge/css-0000FF?style=flat-square&logo=css3&loColor=ffffff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=ffffff) 
-- [![Nodejs](https://img.shields.io/badge/-Nodejs-026E00?style=flat-square&logo=nodejs&logoColor=ffffff)](https://nodejs.org/en)
-[![php](https://img.shields.io/badge/-php-7A86B8?style=flat-square&logo=php&logoColor=cccccc)](https://www.php.net/) 
-![Mysql](https://img.shields.io/badge/Mysql-00FFFF?style=flat-square&logo=mysql&logoColor=ffffff)
--  [![Linux](https://img.shields.io/badge/-Linux-333333?style=flat-square&logo=linux&logoColor=white)](https://www.linuxfoundation.org/) 
-![npm](https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
-[![Git](https://img.shields.io/badge/-Git-f05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-***
-[![](https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+<h1 align="center">Hi，我是小赤 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FABD2F&center=true&vCenter=true&width=520&lines=Exploring+Deep+Learning+%F0%9F%94%AD;Learning+Java+%E2%98%95;Building+Dogsbody+%F0%9F%A4%9D" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:xiaochyh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-xiaochyh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=chyhhwen&style=flat-square&color=FABD2F&label=Profile+Views" />
+</p>
+
+---
+
+### 🙋 About Me
+
+- 🔭 正在研究 **Deep Learning**
+- 🌱 正在學習 **Java**
+- 👯 想找人一起做 **Dogsbody**
+- 📫 聯絡我：**xiaochyh@gmail.com**
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" /></a>
+</p>
+
+**Web**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <a href="https://nodejs.org/en"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+**Tools**
+
+<p>
+  <a href="https://www.linuxfoundation.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /></a>
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a>
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/0-profile-details.svg" width="98%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/1-repos-per-language.svg" width="48%" />
+  <img src="https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/2-most-commit-language.svg" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/3-stats.svg" width="48%" />
+  <img src="https://raw.githubusercontent.com/chyhhwen/chyhhwen/master/profile-summary-card-output/gruvbox/4-productive-time.svg" width="48%" />
+</p>
+
+<p align="center">
+  <sub>Cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">github-profile-summary-cards</a></sub>
+</p>
