@@ -60,6 +60,18 @@
 
 ---
 
+### ♟️ 來下一盤西洋棋
+
+<p align="center">
+  <a href="https://github.com/chyhhwen/readme-chess">
+    <img src="https://raw.githubusercontent.com/chyhhwen/readme-chess/main/board.svg" width="320" alt="目前棋盤" />
+  </a>
+  <br />
+  <a href="https://github.com/chyhhwen/readme-chess"><b>▶ 輪到你下白棋</b></a>
+</p>
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
