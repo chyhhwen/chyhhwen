@@ -16,7 +16,7 @@
 ### 🙋 About Me
 
 - 🔭 正在研究 **Deep Learning**
-- 🌱 正在學習 **Java**
+- 🌱 正在學習 **Rust**
 - 👯 想找人一起做 **Dogsbody**
 - 📫 聯絡我：**xiaochyh@gmail.com**
 
