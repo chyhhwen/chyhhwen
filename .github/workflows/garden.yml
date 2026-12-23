@@ -1,0 +1,37 @@
+# 每天重畫一次後花園的圖：commit 田、工具磚牆。圖沒變就什麼都不做。
+name: 後花園
+
+on:
+  schedule:
+    - cron: '47 20 * * *' # 台灣時間每天早上 4:47
+  push:
+    paths: ['garden/garden.mjs', 'garden/art/**', '.github/workflows/garden.yml'] # 改了就馬上重畫
+  workflow_dispatch: #      也可以到 Actions 頁面手動跑
+
+permissions:
+  contents: write # 把畫好的圖推回來
+
+concurrency:
+  group: garden
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 重畫
+        run: node garden/garden.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: 有變才 commit
+        run: |
+          if [ -z "$(git status --porcelain -- garden)" ]; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add garden/farm-day.svg garden/farm-night.svg garden/stack.svg
+          git commit -m '後花園：重畫'
+          git pull --rebase # 剛好有別的 commit 先推上去也不會失敗
+          git push
