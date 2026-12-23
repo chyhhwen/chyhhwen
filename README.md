@@ -64,5 +64,5 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chyhhwen&style=flat-square&color=c98d0a&label=%E4%BE%86%E9%80%9B%E9%81%8E%E7%9A%84%E4%BA%BA" alt="來逛過的人數">
+  <img src="https://komarev.com/ghpvc/?username=chyhhwen&style=flat-square&color=c98d0a&label=%E4%BE%86%E9%80%9B%E9%81%8E%E7%9A%84%E4%BA%BA" alt="看過">
 </p>
